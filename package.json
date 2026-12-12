@@ -1,0 +1,10 @@
+{
+  "name": "amer-karim-fuel-cell-energy",
+  "version": "1.0.0",
+  "description": "The hydrogen fuel cell: the emf from the free energy change, the energy in a kilogram of hydrogen, and the efficiency against burning it - an Arabic chemistry study tool by Amer Karim",
+  "main": "lib.js",
+  "scripts": { "test": "node --test" },
+  "keywords": ["chemistry", "fuel cell", "electrochemistry", "emf", "hydrogen", "arabic", "thanawiya"],
+  "author": "Amer Karim",
+  "license": "MIT"
+}
